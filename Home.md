@@ -11,7 +11,7 @@
 * [Datatypes](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Datatypes)
 * [Variable Declaring](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Variable-Declaring)
 * [Automated Variables](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Automated-Variables)
-* Type Casting
+* [Type Casting](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Type-Casting)
 * Secured Assigning
 * Lists
 * Conditional Statements
