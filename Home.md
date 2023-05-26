@@ -9,7 +9,7 @@
 ## Contents
 
 * [Datatypes](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Datatypes)
-* Variable Declaring
+* [Variable Declaring](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Variable-Declaring)
 * Automated Variables
 * Type Casting
 * Secured Assigning
