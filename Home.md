@@ -8,7 +8,7 @@
 ***
 ## Contents
 
-* Datatypes
+* [Datatypes](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Datatypes)
 * Variable Declaring
 * Automated Variables
 * Type Casting
