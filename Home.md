@@ -1,0 +1,35 @@
+# To Begin With...
+* Heaven is a programming language which works on Java Virtual Machine (JVM). Minimum required JDK version is **JDK 11**.
+* All Java code is valid inside Heaven.
+* Heaven is compiled line by line. According to this feature, there is no need for any semicolons, which is why they have been omitted.
+* To convert the **Heaven** code to **Java** code and then execute it, use the **initial** method from the **Initializing** class.
+
+
+***
+## Contents
+
+* Datatypes
+* Variable Declaring
+* Automated Variables
+* Type Casting
+* Secured Assigning
+* Lists
+* Conditional Statements
+* Loop Statements
+* Functions
+* Importing
+
+
+***
+## Libraries
+
+* io
+* lists
+* files
+* math
+* gui
+
+
+***
+## Lastly...
+* Future Goals
