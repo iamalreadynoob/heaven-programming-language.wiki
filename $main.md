@@ -15,7 +15,7 @@
 * [Secured Assigning](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Secured-Assigning)
 * [Lists](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Lists)
 * [Conditional Statements](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Conditional-Statements)
-* Loop Statements
+* [Loop Statements](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Loop-Statements)
 * Functions
 * Importing
 
