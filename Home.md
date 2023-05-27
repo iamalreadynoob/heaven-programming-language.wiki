@@ -12,7 +12,7 @@
 * [Variable Declaring](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Variable-Declaring)
 * [Automated Variables](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Automated-Variables)
 * [Type Casting](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Type-Casting)
-* Secured Assigning
+* [Secured Assigning](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Secured-Assigning)
 * Lists
 * Conditional Statements
 * Loop Statements
