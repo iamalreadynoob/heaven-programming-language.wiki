@@ -16,7 +16,7 @@
 * [Lists](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Lists)
 * [Conditional Statements](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Conditional-Statements)
 * [Loop Statements](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Loop-Statements)
-* Functions
+* [Functions](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Functions)
 * Importing
 
 ***
