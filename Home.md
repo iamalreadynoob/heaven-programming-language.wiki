@@ -23,7 +23,7 @@
 
 ## Libraries
 
-* io
+* [io](https://github.com/iamalreadynoob/heaven-programming-language/wiki/io-Library)
 * lists
 * files
 * math
