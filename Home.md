@@ -26,7 +26,7 @@
 * [io](https://github.com/iamalreadynoob/heaven-programming-language/wiki/io-Library)
 * [lists](https://github.com/iamalreadynoob/heaven-programming-language/wiki/lists-Library)
 * [files](https://github.com/iamalreadynoob/heaven-programming-language/wiki/files-Library)
-* math
+* [math](https://github.com/iamalreadynoob/heaven-programming-language/wiki/math-Library)
 * gui
 
 
