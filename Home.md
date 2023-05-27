@@ -14,13 +14,13 @@
 * [Type Casting](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Type-Casting)
 * [Secured Assigning](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Secured-Assigning)
 * [Lists](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Lists)
-* Conditional Statements
+* [Conditional Statements](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Conditional-Statements)
 * Loop Statements
 * Functions
 * Importing
 
-
 ***
+
 ## Libraries
 
 * io
