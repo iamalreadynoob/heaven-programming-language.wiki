@@ -1,4 +1,4 @@
-* Instead **for** and **while** keywords, only loop is used in Heaven.
+* Instead **for** and **while** keywords, only **loop** is used in Heaven.
 
 ***
 
