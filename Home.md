@@ -32,4 +32,4 @@
 
 ***
 ## Lastly...
-* Future Goals
+* [Future Goals](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Future-Goals)
