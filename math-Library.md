@@ -31,7 +31,7 @@ It is used to supply basic mathematical calculation functions.
 
 # Root
 
-*There are two different patterns:
+* There are two different patterns:
 
 `math >> root base powRoot = var`
 
@@ -44,7 +44,7 @@ It is used to supply basic mathematical calculation functions.
 
 # Absolute
 
-*There are two different patterns:
+* There are two different patterns:
 
 `math >> abs raw = var`
 
