@@ -1,6 +1,6 @@
 # Purpose
 
-To supply basic mathematical calculation functions.
+It is used to supply basic mathematical calculation functions.
 
 ***
 
