@@ -31,5 +31,12 @@
 
 
 ***
+
+## Example Projects
+
+* [Wordle](https://github.com/iamalreadynoob/wordle-game)
+
+***
+
 ## Lastly...
 * [Future Goals](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Future-Goals)
