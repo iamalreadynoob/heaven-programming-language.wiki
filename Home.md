@@ -14,7 +14,7 @@
 * [Type Casting](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Type-Casting)
 * [Secured Assigning](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Secured-Assigning)
 * [Lists](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Lists)
-* Maps
+* [Maps](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Maps)
 * [Conditional Statements](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Conditional-Statements)
 * [Loop Statements](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Loop-Statements)
 * [Functions](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Functions)
