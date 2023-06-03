@@ -1,4 +1,4 @@
-* There are **10** different predefined data types in Heaven. Here they are with their equivalents in Java:
+* There are **10** different **vital** data types in Heaven. Here they are with their equivalents in Java:
 
 | Type        | Refers To            |
 |-------------|----------------------|
