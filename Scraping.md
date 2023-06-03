@@ -38,6 +38,7 @@
 # Getting Text From Web Elements
 
 `scraping >> getText element(s) = @type name`
+
 `scraping >> getText element(s) = name` 
 
 **getText** method returns **text** or **listastext**. **element(s)** might be **wobj** or **listaswobj**.
