@@ -29,6 +29,7 @@
 * [files](https://github.com/iamalreadynoob/heaven-programming-language/wiki/files-Library)
 * [math](https://github.com/iamalreadynoob/heaven-programming-language/wiki/math-Library)
 * [gui](https://github.com/iamalreadynoob/heaven-programming-language/wiki/gui-Library)
+* scraping
 
 
 ***
