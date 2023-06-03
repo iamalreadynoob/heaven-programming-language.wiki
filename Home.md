@@ -9,6 +9,7 @@
 ## Contents
 
 * [Vital Datatypes](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Vital-Datatypes)
+* [Predefined Datatypes](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Predefined-Datatypes)
 * [Variable Declaring](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Variable-Declaring)
 * [Automated Variables](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Automated-Variables)
 * [Type Casting](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Type-Casting)
