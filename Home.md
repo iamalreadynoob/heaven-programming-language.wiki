@@ -39,7 +39,7 @@
 
 * [Rooted Keywords](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Rooted-Keywords)
 * [Persistent Keywords](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Persistent-Keywords)
-* Pass Keywords
+* [Pass Keywords](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Pass-Keywords)
 * Relative Keywords
 
 ***
