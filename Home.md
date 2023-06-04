@@ -35,6 +35,15 @@
 
 ***
 
+## Keywords
+
+* Rooted Keywords
+* Persistent Keywords
+* Pass Keywords
+* Relative Keywords
+
+***
+
 ## Example Projects
 
 * [Wordle](https://github.com/iamalreadynoob/wordle-game)
