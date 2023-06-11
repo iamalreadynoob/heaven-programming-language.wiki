@@ -13,6 +13,7 @@
 * [Client-Defined Datatypes](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Client-Defined-Datatypes)
 * [Variable Declaring](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Variable-Declaring)
 * [Automated Variables](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Automated-Variables)
+* Relations
 * [Type Casting](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Type-Casting)
 * [Secured Assigning](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Secured-Assigning)
 * [Lists](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Lists)
