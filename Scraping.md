@@ -53,6 +53,14 @@
 
 ***
 
+# Clicking
+
+`scraping >> click element`
+
+**element** must be **wobj**.
+
+***
+
 # Web Driver Closing
 
 `scraping >> close`
