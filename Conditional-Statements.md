@@ -73,6 +73,32 @@ else
 
 ***
 
+## Jump Statement
+
+* **Jump** statement is a nested block type. It jumps **i** after conditional block which is related the current one.
+* The pattern is `jump i condition`
+
+### Example
+```
+@num test = 2
+
+    if test == 2
+        test *= 2
+
+        jump 1 test == 4
+    end
+    elif test >= 8
+        if test < 10
+            io >> out that's true!
+        end
+    end
+    else
+        io >> out nope!
+    end
+```
+
+***
+
 ## Switch - Case
 
 ```
