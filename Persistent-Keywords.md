@@ -14,6 +14,7 @@ These keywords are defined inside Heaven and using them as variable name is ille
 * fnum
 * finish
 * in
+* jump
 * let
 * listasfnum
 * listaslnum
