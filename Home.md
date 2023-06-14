@@ -20,9 +20,10 @@
 * [Maps](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Maps)
 * [Conditional Statements](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Conditional-Statements)
 * [Loop Statements](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Loop-Statements)
+* Try-Catch
 * [Functions](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Functions)
 * [Importing](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Importing)
-* [Keyword Designing](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Keyword-Designing)
+* [Rules](https://github.com/iamalreadynoob/heaven-programming-language/wiki/Keyword-Designing)
 
 ***
 
